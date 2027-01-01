@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurum | Luxury Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">Aurum</a>
+    <nav><a href="#shop">Shop</a> <a href="#about">About</a></nav>
+    <button id="cartBtn" class="btn-line">Cart (<span id="count">0</span>)</button>
+  </header>
+
+  <section class="hero">
+    <h1>Crafted to be remembered</h1>
+    <p>Premium watches, bags and fragrances, chosen with care.</p>
+    <a href="#shop" class="btn">Shop the collection</a>
+  </section>
+
+  <main id="shop">
+    <div class="tools">
+      <div id="filters">
+        <button data-cat="All" class="active">All</button>
+        <button data-cat="Watches">Watches</button>
+        <button data-cat="Bags">Bags</button>
+        <button data-cat="Perfume">Perfume</button>
+      </div>
+      <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+    </div>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <footer id="about">
+    <p class="logo">Aurum</p>
+    <p>Free shipping across India. 7-day easy returns.</p>
+    <p>© 2027 Aurum. support@example.com</p>
+  </footer>
+
+  <aside id="cart" aria-label="Shopping cart">
+    <div class="row"><h2>Your cart</h2><button id="close" class="btn-line">Close</button></div>
+    <div id="items"></div>
+    <div class="row total"><span>Total</span><strong id="total">₹0</strong></div>
+    <button id="checkout" class="btn">Checkout</button>
+    <p id="msg" role="status"></p>
+  </aside>
+  <div id="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
